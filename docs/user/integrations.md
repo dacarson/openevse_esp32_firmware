@@ -66,5 +66,5 @@ The replaced MQTT topics are not subscribed to. Values are applied at most every
 Everything MQTT can feed in, HTTP can too: POST JSON to the device's `/status`
 endpoint with any of `voltage`, `shaper_live_pwr`, `solar`, `grid_ie`,
 `battery_level`, `battery_range`, `time_to_full_charge`. The complete HTTP API
-is documented at
-[openevse.stoplight.io](https://openevse.stoplight.io/docs/openevse-wifi-v4/).
+is documented in
+[api.yml](../../api.yml).

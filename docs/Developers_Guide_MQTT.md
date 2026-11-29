@@ -2,7 +2,7 @@
 
 This guide describes the MQTT API implemented by the OpenEVSE WiFi gateway firmware (ESP32, v4.x and later). It covers device discovery, the topics the charging station publishes, the command topics it subscribes to, RAPI passthrough over MQTT, and the integration topics used for solar PV divert, current shaping and vehicle data.
 
-The companion HTTP API is documented in the [OpenEVSE WiFi API reference](https://openevse.stoplight.io/docs/openevse-wifi-v4) ([api.yml](../api.yml)). The MQTT command topics accept the same JSON payloads as the equivalent HTTP endpoints, so the two APIs can be used interchangeably.
+The companion HTTP API is documented in the OpenAPI reference [api.yml](../api.yml). The MQTT command topics accept the same JSON payloads as the equivalent HTTP endpoints, so the two APIs can be used interchangeably.
 
 - [Prerequisites](#prerequisites)
 - [MQTT setup](#mqtt-setup)
@@ -428,7 +428,7 @@ The firmware does **not** publish Home Assistant MQTT auto-discovery messages. F
 
 - [MQTT API summary](../docs/mqtt.md)
 - [RAPI reference](../docs/rapi.md)
-- [HTTP API reference (OpenAPI)](https://openevse.stoplight.io/docs/openevse-wifi-v4) / [api.yml](../api.yml)
+- [HTTP API reference (OpenAPI)](../api.yml)
 - [Config schema](../models/Config.yaml), [Properties schema](../models/Properties.yaml), [Claim schema](../models/Claim.yaml), [Limit schema](../models/Limit.yaml)
 - [OpenEVSE WiFi user guide](../docs/user-guide.md)
 - [OpenEVSE controller firmware (RAPI implementation)](https://github.com/OpenEVSE/open_evse)

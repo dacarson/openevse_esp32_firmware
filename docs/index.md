@@ -22,8 +22,8 @@ the web UI, with screenshots.
 
 ## API references
 
-- [HTTP API](https://openevse.stoplight.io/docs/openevse-wifi-v4/) (OpenAPI
-  source: [api.yml](../api.yml))
+- [HTTP API](../api.yml) (OpenAPI) and its
+  [route index](developer/http-api.md)
 - [MQTT API](mqtt.md) and the [MQTT developer guide](Developers_Guide_MQTT.md)
 - [RAPI protocol](rapi.md)
 - [Character LCD display](lcd.md) — what the 2×16 LCD shows in each state

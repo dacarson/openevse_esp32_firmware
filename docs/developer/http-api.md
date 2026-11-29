@@ -1,10 +1,8 @@
 # HTTP API index
 
-The full reference, with request and response schemas, is [api.yml](../../api.yml)
-(also published on
-[Stoplight](https://openevse.stoplight.io/docs/openevse-wifi-v4/)). This page is
-the route index: every route registered in `src/web_server*.cpp` has an entry in
-`api.yml`, and `scripts/check_api_routes.py` (run by the *Validate API docs*
+The full reference, with request and response schemas, is [api.yml](../../api.yml).
+This page is the route index: every route registered in `src/web_server*.cpp`
+has an entry in `api.yml`, and `scripts/check_api_routes.py` (run by the *Validate API docs*
 workflow) fails the build if one is added without it.
 
 ## Authentication

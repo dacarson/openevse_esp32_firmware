@@ -70,7 +70,7 @@ The WiFi gateway uses an **ESP32** which communicates with the OpenEVSE controll
   management system
 - [RFID authorisation](docs/user/rfid.md) — card-based access with per-user
   charge history (PN532 module)
-- [HTTP API](https://openevse.stoplight.io/docs/openevse-wifi-v4/) +
+- [HTTP API](api.yml) +
   WebSocket live stream; [RAPI passthrough](docs/rapi.md)
 
 ### System & safety
@@ -126,7 +126,7 @@ priorities, RAPI patterns), [building the firmware](docs/developer/building.md)
 
 ### API references
 
-[HTTP API](https://openevse.stoplight.io/docs/openevse-wifi-v4/) ·
+[HTTP API](api.yml) ·
 [MQTT API](docs/mqtt.md) ([developer guide](docs/Developers_Guide_MQTT.md)) ·
 [RAPI protocol](docs/rapi.md)
 
